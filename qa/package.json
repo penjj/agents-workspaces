@@ -1,0 +1,11 @@
+{
+  "name": "@agents-workspaces/qa",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:e2e": "bun test"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.49.0"
+  }
+}
